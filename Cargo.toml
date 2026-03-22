@@ -1,0 +1,10 @@
+[package]
+name = "sqfs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+binrw = "0.15"
+bitflags = "2.11.0"
+flate2 = "1.1.5"
